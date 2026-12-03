@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0415-add-strings](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0415-add-strings/) | Easy |
+| [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [2325-decode-the-message](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/2325-decode-the-message/) | Easy |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/2391-minimum-amount-of-time-to-collect-garbage/) | Medium |
 ## Dynamic Programming
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [2325-decode-the-message](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/2325-decode-the-message/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -111,12 +113,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -130,4 +134,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 <!---LeetCode Topics End-->
