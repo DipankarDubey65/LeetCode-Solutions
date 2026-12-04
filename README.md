@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
 | [0704-binary-search](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -138,5 +141,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 <!---LeetCode Topics End-->
