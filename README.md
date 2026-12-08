@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0621-task-scheduler](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [2325-decode-the-message](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/2325-decode-the-message/) | Easy |
 ## Backtracking
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
+| [0621-task-scheduler](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0704-binary-search](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
+| [0621-task-scheduler](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
+| [0621-task-scheduler](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -137,10 +141,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0621-task-scheduler](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
+| [0621-task-scheduler](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 <!---LeetCode Topics End-->
