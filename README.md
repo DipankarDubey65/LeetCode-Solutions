@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0509-fibonacci-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0048-rotate-image/) | Medium |
 | [0415-add-strings](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0415-add-strings/) | Easy |
+| [0509-fibonacci-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -149,4 +151,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
