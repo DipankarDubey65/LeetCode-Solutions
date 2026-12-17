@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0022-generate-parentheses](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0415-add-strings](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0415-add-strings/) | Easy |
 | [0767-reorganize-string](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [0917-reverse-only-letters](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0917-reverse-only-letters/) | Easy |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0509-fibonacci-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0022-generate-parentheses](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -168,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0137-single-number-ii](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0137-single-number-ii/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0022-generate-parentheses](https://github.com/DipankarDubey65/LeetCode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
