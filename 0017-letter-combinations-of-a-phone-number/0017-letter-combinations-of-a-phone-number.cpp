@@ -1,45 +1,38 @@
 class Solution {
 public:
-    void solve(string &output,unordered_map<char,string>&mapping, vector<string>&ans,string digits,int i){
-        //base case
-        if(i>=digits.size()){
-            if(output.size()>0){
-                ans.push_back(output);
-            }
-            return ;
+    void solve(string&digits,string&temp,vector<string>&ans,unordered_map<char,string>&f,int s){
+        // base case
+        if(s==digits.size()){
+            ans.push_back(temp);
+            return;
         }
-        //1 case i will solve and onother case recursion solve
-        char digi = digits[i];
-        string mappedString = mapping[digi];
-
-        for(char ch: mappedString){
-            //hr character k liye crecursive call marni hai ,after including in output string
-            output.push_back(ch);
-            // recursive call
-            solve(output,mapping,ans,digits,i+1);
-            //backtrack
-            output.pop_back();
+        char d = digits[s];
+        string letter = f[d];
+        for(int i=0;i<letter.size();i++){
+            temp.push_back(letter[i]);
+            solve(digits,temp,ans,f,s+1);
+            temp.pop_back();
         }
+        return;
     }
-    vector<string> letterCombinations(string digits) {
-        vector<string>ans;
-        unordered_map<char,string>mapping;
 
-        mapping['2']="abc";
-        mapping['3']="def";
-        mapping['4']="ghi";
-        mapping['5']="jkl";
-        mapping['6']="mno";
-        mapping['7']="pqrs";
-        mapping['8']="tuv";
-        mapping['9']="wxyz";
-      
-       string output="";
-        int i=0;
-        solve(output,mapping,ans,digits,i);
+    vector<string> letterCombinations(string digits) {
+        unordered_map<char,string>f;
+        f['2'] = "abc";
+        f['3'] = "def";
+        f['4'] = "ghi";
+        f['5'] = "jkl";
+        f['6'] = "mno";
+        f['7'] = "pqrs";
+        f['8'] = "tuv";
+        f['9'] = "wxyz";
+
+        vector<string>ans;
+        string temp = "";
+        int s =0;        
+        solve(digits,temp,ans,f,s);
 
         return ans;
-
 
     }
 };
